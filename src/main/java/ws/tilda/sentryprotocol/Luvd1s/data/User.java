@@ -27,7 +27,7 @@ public class User {
     @Column(length = 8)
     private String apiKeySuffix;
 
-    @Column(nullable = false, length = 20)
+    @Column(name = "user_role", nullable = false, length = 20)
     private String role = "USER";
 
     public Long getId() { return id; }
