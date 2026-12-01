@@ -1,18 +1,18 @@
 # Luvd1s
 
-A multi-tenant personal CRM. Track contacts, log interactions, see analytics. Built as a full-stack Java application with a Vaadin frontend, a REST API, and production-grade tooling.
+A personal or professional customer relationship manager/casual relationship manager. Track your contacts, log interactions, see analytics, and never have to worry about that data being harvested. Built as a full-stack Java application with a Vaadin frontend, a REST API, and production-grade tooling using Spring Boot architecture.
 
 [**Live demo**](https://luvd1s.onrender.com) — login with `admin` / `admin123`
 
-> The service runs on Render's free tier and sleeps after 15 minutes of inactivity. First request after a nap takes 30–60 seconds to wake up.
+> The service runs on Render's free tier and sleeps after 15 minutes of inactivity. First request after a nap takes 30–60 seconds to wake up. Please be patient, I can not afford to pay for a higher tier right now.
 
 ---
 
 ## What it does
 
 - **Contacts** — people with tags, companies, roles, birthdays, and notes
-- **Interactions** — calls, emails, meetings, coffees, and everything else, with edit/delete
-- **Analytics** — frequency of contact over time and interaction type breakdowns, both globally and per-person
+- **Interactions** — calls, emails, meetings, coffees, and everything else, with edit/delete options
+- **Analytics** — frequency of contact over time and interaction type, with breakdowns, both globally and per-person, and a persistent reminder when a contact hasn't been interacted with after a certain timeframe.
 - **Dashboard** — stale contacts, upcoming birthdays, tag and company breakdowns
 - **AI assistant** — optional, off by default, PII-scrubbed, on-demand chat for questions like "who should I reach out to?"
 - **REST API** — CRUD over people, interactions, and tags for any external client
